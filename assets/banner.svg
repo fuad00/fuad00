@@ -24,7 +24,7 @@
 
     <g font-size="18" font-weight="600" text-anchor="middle">
       <rect x="80" y="212" width="200" height="40" rx="20" fill="#1f6feb" fill-opacity="0.18" stroke="#58a6ff" stroke-opacity="0.6"/>
-      <text x="180" y="238" fill="#79c0ff">Android · LineageOS</text>
+      <text x="180" y="238" fill="#79c0ff">Android · iOS</text>
 
       <rect x="296" y="212" width="130" height="40" rx="20" fill="#8957e5" fill-opacity="0.18" stroke="#bc8cff" stroke-opacity="0.6"/>
       <text x="361" y="238" fill="#d2a8ff">Security</text>
