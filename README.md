@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Fuad Alekperov: builds things that run on phones, servers and in games" width="100%"/>
+  <img src="https://raw.githubusercontent.com/fuad00/fuad00/refs/heads/main/assets/banner.svg" alt="Fuad Alekperov: builds things that run on phones, servers and in games" width="100%"/>
 </div>
 
 <p align="center">
