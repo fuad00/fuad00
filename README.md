@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/fuad00/fuad00/refs/heads/main/assets/banner.svg" alt="Fuad Alekperov: I build, run, and secure systems across infrastructure and mobile." width="100%"/>
+  <img src="https://raw.githubusercontent.com/fuad00/fuad00/main/assets/banner.svg?v=be461df" alt="Fuad Alekperov: I build, run, and secure systems across infrastructure and mobile." width="100%"/>
 </div>
 
 <p align="center">
