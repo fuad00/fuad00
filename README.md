@@ -12,6 +12,17 @@
 
 I build things that run on phones, servers and in games, and I take apart the ones that don't behave.
 
+### Selected work
+
+| Project | Focus |
+| :--- | :--- |
+| [iKeyboard](https://github.com/fuad00/iKeyboard) | A foldable-friendly Android keyboard |
+| [Atlas](https://github.com/fuad00/Atlas) | An offline Android settings explorer |
+| [Android-CamSwap-OpenSource](https://github.com/fuad00/Android-CamSwap-OpenSource) | Android camera experiments |
+| [skyline-jumper](https://github.com/fuad00/skyline-jumper) | A 2D base-jumping game for Android and iOS |
+| Security research | Exploring web application security |
+| iOS utilities | Device-side utilities for contacts |
+
 ### What I'm up to
 
 | | |
@@ -22,12 +33,6 @@ I build things that run on phones, servers and in games, and I take apart the on
 | 🐳 **Self-hosting** | docker-first experiments: [DeepFace × Weaviate PoC](https://github.com/fuad00/docker-deepface-weaviate-example), plus forks of authentik, Zoraxy, Guacamole, NetAlertX |
 | 🧠 **Local AI** | running large open models on consumer GPUs: [`Strata`](https://github.com/fuad00/Strata) and [`project-maya`](https://github.com/fuad00/project-maya) forks |
 | 🇮🇹 **Side quest** | [`learn-italian`](https://github.com/fuad00/learn-italian): Italian for Russian speakers, [live](https://fuad00.github.io/learn-italian/) |
-
-### Stack
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,c,py,cs,unity,java,kotlin,go,js,bash,docker,linux,git" alt="Tech stack"/>
-</p>
 
 ### GitHub in numbers
 
